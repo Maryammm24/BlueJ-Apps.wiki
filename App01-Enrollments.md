@@ -33,7 +33,7 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 
 *To be replaced by students own screen shot*   
 
-![Enrolments Tests Stage 1]()    
+![Enrolments Tests Stage 1](https://github.com/Maryammm24/BlueJ-Apps/blob/master/app211-enrollments/Screenshot%202021-10-01%20at%2012.10.52.png)    
 
 *To be replaced by a link to the students own text file*  
 
