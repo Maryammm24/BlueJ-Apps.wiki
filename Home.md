@@ -10,3 +10,4 @@ I like the idea of creating something new, and I believe computing can help me i
 4. [App21-04-Stock]()
 5. [App21-05-Songs]()
 5. [App21-06-Zuul]()
+## Course Work Assessment Part B
