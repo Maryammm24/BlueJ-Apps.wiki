@@ -58,13 +58,9 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 5. Add this module as part of the course
 6. Print out the details of the course's module
 
-### Student Testing
+### Student Testing   
 
-*To be replaced by students own screen shot including the students own details*   
-
-![Enrolments Tests Stage 1](https://github.com/Maryammm24/BlueJ-Apps/blob/master/app211-enrollments/Screenshot%202021-10-23%20at%2000.53.07.png)    
-
-*To be replaced by links to the students own text files*        
+![Enrolments Tests Stage 1](https://github.com/Maryammm24/BlueJ-Apps/blob/master/app211-enrollments/Screenshot%202021-10-23%20at%2000.53.07.png)            
 
 [Tests Stage 2](https://github.com/Maryammm24/BlueJ-Apps/blob/master/app211-enrollments/tests/test2.txt)
 
