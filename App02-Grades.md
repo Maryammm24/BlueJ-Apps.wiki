@@ -81,8 +81,6 @@ The text file should be stored in the repository, and a link to that file added 
 
 ![Test Stage 2](https://github.com/Maryammm24/BlueJ-Apps/blob/master/app212-grades/Screenshot%202021-11-05%20at%2013.56.49.png)
 
-<em>To be added by the student</em>
-
 [Link to the Terminal Window Tests Stage 1](https://github.com/Maryammm24/BlueJ-Apps/blob/master/app212-grades/tests/tes1.txt)     
 [Link to the Terminal Window Tests Stage 2](https://github.com/Maryammm24/BlueJ-Apps/blob/master/app212-grades/test2.txt)
 
