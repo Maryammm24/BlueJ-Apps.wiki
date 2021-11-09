@@ -90,10 +90,8 @@ The text file should be stored in the repository, and a link to that file added 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
-<em>To be Added by the student</em>
-
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. The application does not have user interface.
+2. There is one mark per module meaning it is limiting the number of assignments one module could have. 
+3. The application could give students an average grade.
+4. The application could also have percentages.
+5. Allow the application to give extra credits.
