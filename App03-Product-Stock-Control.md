@@ -69,8 +69,9 @@ Test stage 2 of your app by:-
 9. List all products whose stock levels are below a set level
 
 [Tests Stage 1](https://github.com/Maryammm24/BlueJ-Apps/blob/master/app213-products/test1.txt)     
-[Tests Stage 2(Part 1)](https://github.com/Maryammm24/BlueJ-Apps/blob/master/app213-products/test2.txt)       
-[Tests Stage 2(Part 2)]() 
+[Tests Stage 2(Part 1/2)](https://github.com/Maryammm24/BlueJ-Apps/blob/master/app213-products/test2.txt)       
+[Tests Stage 2(Part 3/4)](https://github.com/Maryammm24/BlueJ-Apps/blob/master/app213-products/test2.1.txt) 
+[Tests Stage 2(Part 5/6)]()
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
