@@ -59,6 +59,9 @@ Test stage 2 of your app by:-
 
 3. Adding 10 unique products
 4. Listing 10 Products
+
+![test stage 2](https://github.com/Maryammm24/BlueJ-Apps/blob/master/app213-products/Screenshot%202021-11-19%20at%2013.17.05.png)
+
 5. Buying different quantities (1-10) of 10 products
 6. Selling different quantities (1-10) of 10 products
 7. Remove a product
