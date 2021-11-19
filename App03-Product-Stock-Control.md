@@ -79,10 +79,8 @@ Test stage 2 of your app by:-
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
-<em>To be Added by the student</em>
-
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. The application cannot restock when the stock is low.
+2. The application locates an item with an product id.
+3. There is no user interface.
+4. The application could show the user the prices of each product.
+5. The application could ask the user if they wanted their products delivered.
