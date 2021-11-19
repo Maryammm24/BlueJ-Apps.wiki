@@ -54,6 +54,9 @@ Test your app by:-
 Test stage 2 of your app by:-
 1. Create a StockList
 2. Create a StockDemo with a StockList
+
+![test stage 2](https://github.com/Maryammm24/BlueJ-Apps/blob/master/app213-products/Screenshot%202021-11-19%20at%2012.58.15.png)
+
 3. Adding 10 unique products
 4. Listing 10 Products
 5. Buying different quantities (1-10) of 10 products
