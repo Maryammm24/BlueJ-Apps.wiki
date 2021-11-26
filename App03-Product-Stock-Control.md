@@ -69,12 +69,16 @@ Test stage 2 of your app by:-
 
 7. Remove a product
 8. List all products that start with a phrase (e.g. "Samsung")
+
+![search product](https://github.com/Maryammm24/BlueJ-Apps/blob/master/app213-products/Screenshot%202021-11-26%20at%2010.41.50.png) 
+
 9. List all products whose stock levels are below a set level
 
 [Tests Stage 1](https://github.com/Maryammm24/BlueJ-Apps/blob/master/app213-products/test1.txt)     
 [Tests Stage 2(Part 1/2)](https://github.com/Maryammm24/BlueJ-Apps/blob/master/app213-products/test2.txt)       
 [Tests Stage 2(Part 3/4)](https://github.com/Maryammm24/BlueJ-Apps/blob/master/app213-products/test2.1.txt)   
 [Tests Stage 2(Part 5/6)](https://github.com/Maryammm24/BlueJ-Apps/blob/master/app213-products/test3.txt)
+[Tests Stage 2(Part 8)]()
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
