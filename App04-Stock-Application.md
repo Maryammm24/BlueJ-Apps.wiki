@@ -77,7 +77,6 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 ### Black Box Testing (10 marks)
 
-*The student must complete the following black box tests.  The actual product name and id can be changed*
 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
@@ -87,13 +86,12 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 04 | Add Product | "add", existing ID | Error Message | Error message was shown |✔️|
 | 05 | Remove Product | "remove", existing ID | Product Removed | Product was removed |✔️|
 | 06 | Remove Product | "remove", non-existing ID | Error Message | Error message was shown |✔️|
-| 07 | Buy Product | "buy", id = 100, amount = 4 | Stock increased by 4 |  | |
-| 08 | Sell Product | "sell", id = 100, amount = 4 | Stock decreased by 4 |  | |
-| 09 | Search Products | "search", name = "xxx" | Products that match "xxx" |  | |
-| 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products |  | |
-| 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked |  | |
-
-*The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
+| 07 | Buy Product | "buy", id = 100, amount = 4 | Stock increased by 4 | 4 items were purchased |✔️|
+| 08 | Sell Product | "sell", id = 100, amount = 4 | Stock decreased by 4 | 4 items were sold |✔️|
+| 09 | Search Products | "search", name = "xxx" | Products that match "xxx" | The searched product did match |✔️|
+| 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products | Low stock items showed |✔️|
+| 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked | Items restocked |✔️|
+  
 
 [Tests 1 to 6.txt](https://github.com/Maryammm24/BlueJ-Apps/blob/master/app214-stock/test1)   
 [Tests 7 to 11.txt](https://github.com/Maryammm24/BlueJ-Apps/blob/master/app214-stock/test2)   
