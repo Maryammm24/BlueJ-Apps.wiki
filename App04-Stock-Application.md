@@ -13,7 +13,7 @@ This application uses the **StockDemo**, **ProductList** and **Product** classes
 
 The **InputReader** class is there to assist simple user input in the terminal window sometimes referred to as the console or command window.
 
-![Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app215-stock/classes.jpg)
+![Class Diagram](https://github.com/Maryammm24/BlueJ-Apps/blob/master/app214-stock/Screenshot%202021-12-20%20at%2004.10.14.png)
 
 ## Requirements
 ### "Running" a Java Program 
@@ -70,7 +70,6 @@ Visual Paradigm is a full CASE (Computer Aided Software Engineering) tool that c
 
 Please watch this video [How to Create Class and Use Case Diagrams using Visual Paradigm](https://www.youtube.com/watch?v=_eiKjYQ99ZM&feature=youtu.be&ab_channel=DerekPeacock)
 
-*The student must replace this UML diagram with their own class diagram!*
 
 ![UML: Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Class%20Diagram1.jpg)   
 ## Testing
