@@ -2,7 +2,9 @@
 *[IntelliJ Ultimate IDEA IJ-App06-Zuul Project](https://github.com/BNU-CO452/BlueJ-Apps)*
 
 ## Description (10 Marks)
-*The student should write a description of their specific game, including how the game can be won or lost*     
+*The student should write a description of their specific game, including how the game can be won or lost*
+In the world full of criminals, you are given the responsibility to save the wrongly accused. You have been assigned the task to 
+Escape is just the beginning!
 
 This game is based on the classic console based game  *Colossal Cave Adventure* by Will Crowther (1975) see
   
