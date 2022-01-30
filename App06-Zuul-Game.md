@@ -2,8 +2,10 @@
 *[IntelliJ Ultimate IDEA IJ-App06-Zuul Project](https://github.com/BNU-CO452/BlueJ-Apps)*
 
 ## Description (10 Marks)
-*The student should write a description of their specific game, including how the game can be won or lost*
-In the world full of criminals, you are given the responsibility to save the wrongly accused. You have been assigned the task to 
+
+In the world full of criminals, you are given the responsibility to save the wrongly accused. You have been assigned the task to save a team member. After working on this project for the past three months, you have finally found the building in which your team member is locked in. You have just received a call from the head of your department telling you there is someone keeping an eye on you meaning your every step counts....
+
+The game is won by safely managing to get your team member out of the prison. You will only lose when someone catches you looking suspicious. Make smart moves and complete this mission!  
 Escape is just the beginning!
 
 This game is based on the classic console based game  *Colossal Cave Adventure* by Will Crowther (1975) see
